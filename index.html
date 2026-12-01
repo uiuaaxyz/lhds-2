@@ -98,9 +98,23 @@
           </a>
           <figcaption>Foto grupal · dale clic para verla en grande y leer el poema</figcaption>
         </figure>
-        <!-- Videopoema "Te vi otra vez" de Uriel Moreno -->
+        <!-- Videopoema "Te vi otra vez" de Uriel Moreno: al darle clic se abre en grande (ver ventana "videopoema") -->
         <figure class="destacada">
-          <div class="videopoema">
+          <a href="#videopoema" class="abrir-video">
+            <img src="img/clase/videopoema-portada.jpg" alt="Videopoema Te vi otra vez">
+            <span>&#9654; Ver el videopoema</span>
+          </a>
+          <figcaption>Videopoema · dale clic para verlo con el poema</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ==================== VENTANA: VIDEOPOEMA "TE VI OTRA VEZ" ====================
+         Se abre al darle clic al videopoema del Archivo y se cierra con la X. -->
+    <div id="videopoema" class="ventana">
+      <a href="#galeria" class="cerrar" title="Cerrar" onclick="this.parentNode.querySelector('video').pause()">&times;</a>
+      <div class="contenido">
+        <div class="videopoema">
             <video src="videos/te-vi-otra-vez.mp4" poster="img/clase/videopoema-portada.jpg" controls playsinline preload="metadata"></video>
             <div class="poema">
               <h3>Te vi otra vez</h3>
@@ -113,10 +127,9 @@
               <p class="firma">Uriel Moreno</p>
             </div>
           </div>
-          <figcaption>Videopoema</figcaption>
-        </figure>
       </div>
-    </section>
+    </div>
+
     <!-- ==================== VENTANA: FOTO GRUPAL EN GRANDE + POEMA ====================
          Se abre al darle clic a la foto grupal de la Galería y se cierra con la X.
          Para cambiar los créditos, edita el párrafo "creditos". -->

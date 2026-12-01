@@ -297,3 +297,33 @@ figure.destacada img {
   font-style: italic;
   font-weight: 700;
 }
+
+/* Videopoema: en el Archivo se ve la portada; al darle clic se abre la ventana con el video y el poema */
+.abrir-video {
+  position: relative;
+  display: block;
+  background-color: var(--negro);
+  text-align: center;
+  cursor: pointer;
+}
+.abrir-video img {
+  display: inline-block;
+  width: auto !important;
+  max-width: 100%;
+  height: 460px !important;
+  object-fit: contain;
+}
+.abrir-video span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background-image: var(--degradado);
+  color: white;
+  font-weight: 900;
+  padding: 14px 22px;
+  white-space: nowrap;
+}
+.ventana .videopoema {
+  background-color: var(--papel);
+}
