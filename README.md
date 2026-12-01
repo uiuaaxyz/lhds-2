@@ -12,8 +12,7 @@ Quiénes somos, Próximo evento, Galería, Video, Nuestra historia y Comentarios
 3. Cambia el texto de `alt` y de `figcaption`.
 
 ## Cómo agregar el video de la clase
-- **YouTube (recomendado):** sube el video, copia el código que va después de `watch?v=` y ponlo en el `<iframe>` que está comentado en la sección Videos.
-- **Archivo .mp4:** ponlo en la carpeta `videos/` y usa la etiqueta `<video>` que está comentada. GitHub no acepta archivos de más de 100 MB.
+Sube el video a YouTube, ve a Compartir > Insertar, copia el link que sale en `src="..."` y ponlo en lugar de `PEGA_AQUI_EL_LINK` en la sección Video de `index.html`. Luego quita el comentario del `<iframe>` y borra el div "pendiente".
 
 ## Archivos
 - `index.html`: toda la página
