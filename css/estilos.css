@@ -185,3 +185,24 @@ footer {
 footer a {
   color: var(--turquesa);
 }
+
+/* Foto destacada: ocupa todo el ancho de la galería */
+figure.destacada {
+  grid-column: 1 / -1;
+}
+figure.destacada img {
+  height: auto;
+}
+
+/* En la Galería las fotos van de 2 en 2 (en celular, de 1 en 1) */
+#galeria .galeria {
+  grid-template-columns: repeat(2, 1fr);
+}
+@media (max-width: 600px) {
+  #galeria .galeria {
+    grid-template-columns: 1fr;
+  }
+}
+#galeria figure:not(.destacada) img {
+  height: 300px;
+}
