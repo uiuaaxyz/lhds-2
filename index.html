@@ -92,11 +92,58 @@
           <figcaption>Mesa de fanzines: "Hago fanzine luego existo"</figcaption>
         </figure>
         <figure class="destacada">
-          <img src="img/clase/foto-5.jpg" alt="Foto grupal en un evento">
-          <figcaption>Foto grupal</figcaption>
+          <!-- Al darle clic se abre en grande (ver la ventana "foto-grupal" abajo) -->
+          <a href="#foto-grupal" class="abrir-foto">
+            <img src="img/clase/foto-5.jpg" alt="Foto grupal en un evento">
+          </a>
+          <figcaption>Foto grupal · dale clic para verla en grande y leer el poema</figcaption>
         </figure>
       </div>
     </section>
+    <!-- ==================== VENTANA: FOTO GRUPAL EN GRANDE + POEMA ====================
+         Se abre al darle clic a la foto grupal de la Galería y se cierra con la X.
+         Para cambiar los créditos, edita el párrafo "creditos". -->
+    <div id="foto-grupal" class="ventana">
+      <a href="#galeria" class="cerrar" title="Cerrar">&times;</a>
+      <div class="contenido">
+        <img src="img/clase/foto-5.jpg" alt="Foto grupal en un evento">
+        <p class="creditos">Foto: [nombre de quien tomó la foto]</p>
+        <div class="poema">
+          <h3>Lleno de tizne</h3>
+          <p><small>[Autor/a del poema]</small></p>
+            <p>Sé que me quieres matar.<br>
+            Estás buscando la forma de deshacerte de mí,<br>
+            de arrancarme los cabellos uno a uno.<br>
+            Te llevarás mi nombre, dejará de pertenecerme,<br>
+            borrarás mis facciones,<br>
+            apagarás la frecuencia de mi voz<br>
+            y ya no me dejarás quitarme los lentes<br>
+            para fingir que no vi a nadie en la esquina.</p>
+            <p>Tu sombra no debería ser esta costra brusca.<br>
+            Debería ser verde, húmeda,<br>
+            porque nadie quiere habitar un paisaje que se pudre, un paisaje oscuro.</p>
+            <p>Te quitarás la vida, lo sé,<br>
+            y quieres llevarme contigo.<br>
+            Quieres que tu colapso sea también mi fin:<br>
+            sepultarme bajo la prisa,<br>
+            dejar que la corriente de tus chubascos me erosione.<br>
+            Quieres obligarme a escuchar el titubeo eléctrico de los postes antes de que caigan,<br>
+            a tragar el estruendo de las sirenas,<br>
+            a ver los cuerpos correr sin rumbo estampándose unos con otros,<br>
+            bajar solos a las vías, convertirse en los nuevos durmientes,<br>
+            a vernos tragados de dos en dos, de cinco en cinco,<br>
+            a ser parte del coro de bocinas y llanto mientras las pisadas me arrancan las uñas de los pies,<br>
+            a contemplar en primera fila cómo te mutilas bloque a bloque.</p>
+            <p>Me gritas en la cara que mi desprecio te dolió:<br>
+            que te hice sufrir y que ahora me toca a mí.</p>
+            <p>Vas a rasguñarme el pecho,<br>
+            a clavar tus uñas en mi garganta.<br>
+            Robarás mis pasos, borrarás el rastro.<br>
+            No quedará memoria de que alguna vez anduve por aquí.</p>
+        </div>
+      </div>
+    </div>
+
 
     <!-- VIDEO DE LA MATERIA
          Opción A (YouTube): sube el video a YouTube, copia el código del video
