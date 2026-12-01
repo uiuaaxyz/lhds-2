@@ -267,3 +267,33 @@ figure.destacada img {
   font-style: italic;
   font-weight: 700;
 }
+
+/* Videopoema: video vertical a un lado y el poema al otro (en celular, uno abajo del otro) */
+.videopoema {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+  padding: 20px;
+}
+.videopoema video {
+  width: 100%;
+  max-width: 320px;
+  border: 2px solid var(--negro);
+}
+.videopoema .poema {
+  flex: 1;
+  min-width: 220px;
+  font-size: 20px;
+}
+.videopoema .poema h3 {
+  font-family: "UnifrakturMaguntia", serif;
+  font-size: 30px;
+  font-weight: 400;
+  margin: 0 0 10px;
+}
+.videopoema .firma {
+  text-align: right;
+  font-style: italic;
+  font-weight: 700;
+}
