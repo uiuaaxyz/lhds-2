@@ -206,3 +206,64 @@ figure.destacada img {
 #galeria figure:not(.destacada) img {
   height: 300px;
 }
+
+/* Foto que se abre en grande (solo CSS, con :target)
+   Al darle clic a la foto grupal, se abre este recuadro. La X lo cierra. */
+.abrir-foto {
+  display: block;
+  cursor: zoom-in;
+}
+.ventana {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background-color: rgba(0, 0, 0, 0.92);
+  overflow-y: auto;
+  padding: 20px;
+}
+.ventana:target {
+  display: block;
+}
+.ventana .contenido {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: var(--papel);
+  border-top: 10px solid;
+  border-image: var(--degradado) 1;
+}
+.ventana .contenido img {
+  display: block;
+  width: 100%;
+}
+.ventana .creditos {
+  margin: 0;
+  padding: 8px 20px;
+  font-size: 14px;
+  background-color: var(--negro);
+  color: white;
+}
+.ventana .poema {
+  padding: 10px 24px 24px;
+}
+.ventana .poema h3 {
+  font-family: "UnifrakturMaguntia", serif;
+  font-size: 30px;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+.ventana .cerrar {
+  position: fixed;
+  top: 12px;
+  right: 18px;
+  color: white;
+  font-size: 40px;
+  font-weight: 900;
+  text-decoration: none;
+  line-height: 1;
+}
+.ventana .firma {
+  text-align: right;
+  font-style: italic;
+  font-weight: 700;
+}
