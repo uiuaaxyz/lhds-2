@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f1ede6"/>
+  <rect x="20" y="20" width="760" height="560" fill="none" stroke="#111" stroke-width="4" stroke-dasharray="16 12"/>
+  <text x="400" y="290" font-family="Arial, sans-serif" font-size="40" font-weight="700" text-anchor="middle" fill="#111">Foto pendiente</text>
+  <text x="400" y="340" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#555">Sube tu foto a img/clase/</text>
+</svg>

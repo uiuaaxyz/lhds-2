@@ -1,32 +1,21 @@
-# lhds-2 · La Hermana de Shakespeare (versión sencilla)
+# La Hermana de Shakespeare (versión para la materia de Diseño)
 
-Lo mismo que [LHDS](https://github.com/uiuaaxyz/LHDS), pero escrito solo con HTML, CSS y JavaScript básicos,
-usando los ejemplos de [W3Schools](https://www.w3schools.com/howto/). No hay frameworks ni datos en JavaScript:
-todo el contenido está escrito directo en el HTML, así que se edita como cualquier página de W3Schools.
+Página sencilla de una sola hoja, hecha solo con HTML y CSS (sin JavaScript).
+Para verla, abre `index.html` en el navegador. Se publica con GitHub Pages desde la rama `main`.
 
-Para verlo, abre `index.html` en el navegador.
+## Secciones
+Quiénes somos, Próximo evento, Galería, Video, Nuestra historia y Comentarios personales.
+
+## Cómo agregar las fotos de la clase
+1. Sube tus fotos a la carpeta `img/clase/` (por ejemplo `foto-1.jpg`, `foto-2.jpg`...).
+2. En `index.html`, en la sección Galería, cambia `img/clase/pendiente.svg` por el nombre de tu foto.
+3. Cambia el texto de `alt` y de `figcaption`.
+
+## Cómo agregar el video de la clase
+El video ya está puesto desde YouTube. Para cambiarlo, cambia el link del `<iframe>` en la sección Video de `index.html` (usa el formato `https://www.youtube.com/embed/CODIGO`).
 
 ## Archivos
-- `index.html`: página principal (cartelera, convocatorias, revista, muro de recuerdos, sobre nosotras, prensa)
-- `archivo.html`: archivo histórico por años (2018–2024)
-- `aviso-legal.html`: aviso de privacidad (texto de ejemplo)
-- `css/estilos.css`: estilos. Cada bloque dice de qué ejemplo de W3Schools viene
-- `js/script.js`: funciones de W3Schools: menú responsivo, filtro, pestañas, modal, imágenes en grande y botón flotante
-- `img/`: logos oficiales y fotos del archivo
-- `docs/`: bases de convocatorias (de ejemplo) y kit de prensa
-
-## Ejemplos de W3Schools usados
-| Parte del sitio | Ejemplo |
-|---|---|
-| Menú y menú para celular | How To: Responsive Top Navigation |
-| Portada | How To: Hero Image |
-| Filtros de la cartelera | How To: Filter Elements |
-| Tarjetas de eventos | How To: Column Cards, Equal Height Columns |
-| Convocatorias propias / externas | How To: Tabs |
-| Formulario de inscripción | How To: Modal, Contact Form |
-| Galería y fotos en grande | How To: Image Grid, Modal Images |
-| Botón "Próximo evento" | How To: Scroll To Top Button |
-
-## Pendiente
-Busca `[POR CONFIRMAR]` y `[EJEMPLO]` en el HTML: nombre y enlace de la revista, redes sociales, correo,
-dirección de la sede Sinarte y eventos reales. Para recibir los formularios, conéctalos a Formspree o Google Forms.
+- `index.html`: toda la página
+- `css/estilos.css`: estilos
+- `img/`: logos, fotos del archivo del colectivo y fotos de la clase
+- `docs/kit-de-prensa-lhds.pdf`: kit de prensa
